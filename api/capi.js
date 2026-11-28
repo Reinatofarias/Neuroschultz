@@ -1,4 +1,4 @@
-const PIXEL_ID = "__PIXEL__";
+const PIXEL_ID = "2155128328428712";
 const ALLOWED = ["PageView", "ViewContent", "InitiateCheckout"];
 
 module.exports = async (req, res) => {
